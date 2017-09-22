@@ -2,6 +2,10 @@ Welcome to the ansible wiki!
 
 `http://docs.ansible.com/ansible/latest/intro_installation.html`
 
+***
+Getting started:
+
+`http://docs.ansible.com/ansible/latest/intro_getting_started.html`
 
 ***
 **Run Ansible on localhost:**
