@@ -19,6 +19,7 @@ Ansible Galaxy:
 
 insert:
 
+`[targets]`
 `localhost ansible_connection=local`
 
 **Run 'adhoc' command:**
