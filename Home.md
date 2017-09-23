@@ -8,6 +8,11 @@ Getting started:
 `http://docs.ansible.com/ansible/latest/intro_getting_started.html`
 
 ***
+Ansible Galaxy:
+
+`https://galaxy.ansible.com`
+
+***
 **Run Ansible on localhost:**
 
 `vim /etc/ansible/hosts`
