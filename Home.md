@@ -13,6 +13,13 @@ Ansible Galaxy:
 `https://galaxy.ansible.com`
 
 ***
+Install Roles:
+
+[http://docs.ansible.com/ansible/latest/galaxy.html#installing-roles](http://docs.ansible.com/ansible/latest/galaxy.html#installing-roles)
+
+`ansible-galaxy install Comcast.sdkman`
+
+***
 **Run Ansible on localhost:**
 
 `vim /etc/ansible/hosts`
